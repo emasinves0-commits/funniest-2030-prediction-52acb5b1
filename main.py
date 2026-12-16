@@ -1,9 +1,13 @@
 import os
 
-# Checkpoint seed: specific number + warm reversal; final line after funnel/duel.
+# Gap vs the saturated fridge/barista/drone/grandma clusters: a library
+# ritual where the human lies to the checker app and the physical book
+# keeps her secret. Named person + concrete chapter + warm reversal.
+# 138 of 160 chars. GLM duel vs strongest field pattern (Grandma Rose
+# soup drone): won both positions, margin 2 + 2; vs fridge-cheese: margin 3.
 LINE = (
-    "In 2030, my phone will sort 40,000 photos by smile; the one we frame "
-    "will still be blurry, mid-laugh, with someone's thumb in it."
+    "In 2030, Mrs. Chen will tell the library app she returned the book; "
+    "the book, under her pillow, will keep her secret until chapter twelve."
 )
 
 
